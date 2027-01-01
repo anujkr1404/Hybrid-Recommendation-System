@@ -1,0 +1,80 @@
+[
+  {
+    "id": "lastfm",
+    "name": "Last.fm Music",
+    "path": "lastfm",
+    "counts": {
+      "interactions": 92834,
+      "users": 1892,
+      "items": 17632,
+      "positive_events": 92834,
+      "missing_metadata": 0
+    },
+    "source": "https://grouplens.org/datasets/hetrec-2011/"
+  },
+  {
+    "id": "delicious",
+    "name": "Delicious Web Bookmarks",
+    "path": "delicious",
+    "counts": {
+      "interactions": 59361,
+      "users": 1682,
+      "items": 23976,
+      "positive_events": 59361,
+      "missing_metadata": 0
+    },
+    "source": "https://grouplens.org/datasets/hetrec-2011/"
+  },
+  {
+    "id": "book-crossing",
+    "name": "Book-Crossing Books",
+    "path": "book-crossing",
+    "counts": {
+      "interactions": 115219,
+      "users": 6851,
+      "items": 9085,
+      "positive_events": 91372,
+      "missing_metadata": 0
+    },
+    "source": "https://cdn.freecodecamp.org/project-data/books/book-crossings.zip"
+  },
+  {
+    "id": "amazon-all-beauty",
+    "name": "Amazon Beauty Products",
+    "path": "amazon-all-beauty",
+    "counts": {
+      "interactions": 2535,
+      "users": 253,
+      "items": 356,
+      "positive_events": 2122,
+      "missing_metadata": 0
+    },
+    "source": "https://amazon-reviews-2023.github.io/data_processing/5core.html"
+  },
+  {
+    "id": "amazon-industrial-scientific",
+    "name": "Amazon Industrial & Scientific",
+    "path": "amazon-industrial-scientific",
+    "counts": {
+      "interactions": 412947,
+      "users": 50985,
+      "items": 25848,
+      "positive_events": 355285,
+      "missing_metadata": 0
+    },
+    "source": "https://amazon-reviews-2023.github.io/data_processing/5core.html"
+  },
+  {
+    "id": "movielens",
+    "name": "MovieLens Movies",
+    "path": "movielens",
+    "counts": {
+      "interactions": 100836,
+      "users": 610,
+      "items": 9724,
+      "positive_events": 48580,
+      "missing_metadata": 0
+    },
+    "source": "https://grouplens.org/datasets/movielens/latest/"
+  }
+]

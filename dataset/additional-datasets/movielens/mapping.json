@@ -1,0 +1,17 @@
+{
+  "user": "user_id",
+  "item": "item_id",
+  "metadata_id": "item_id",
+  "title": "title",
+  "rating": "rating",
+  "timestamp": "timestamp",
+  "category": "genres",
+  "text": [
+    "title"
+  ],
+  "categorical": [
+    "genres"
+  ],
+  "numeric": [],
+  "threshold": 4
+}
